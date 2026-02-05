@@ -1,0 +1,54 @@
+body {
+  background-color: hsl(47, 88%, 63%); 
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.card {
+  background-color: white;
+  max-width: 380px;
+  padding: 24px;
+  border-radius: 20px;
+  border: 1px solid black;
+  box-shadow: 8px 8px 0px 0px rgba(0,0,0,1);
+}
+
+.category {
+  background-color: hsl(47, 88%, 63%);
+  padding: 4px 12px;
+  border-radius: 4px;
+  font-weight: 700;
+  font-size: 14px;
+  display: inline-block;
+  margin: 16px 0;
+}
+
+h1 {
+  font-size: 24px;
+  margin: 12px 0;
+  cursor: pointer;
+}
+
+h1:hover {
+  color: hsl(47, 88%, 63%); 
+}
+
+.author {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 24px;
+}
+
+.author img {
+  width: 32px;
+  height: 32px;
+}
+.blog-img {
+  width: 100%;           
+  display: block;        
+  border-radius: 10px;   
+  object-fit: cover;     
+}
